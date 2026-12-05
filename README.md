@@ -1,6 +1,6 @@
 # 樱花漫剧，免费动漫在线观看
 
-本仓库是「樱花漫剧，免费动漫在线观看」推荐站的静态页面，收录 830 部剧目，每日更新。本站只提供剧目资料与官网导览，观看、播放请前往官网。
+本仓库是「樱花漫剧，免费动漫在线观看」推荐站的静态页面，整理五百六十部以上已核对的漫剧资料，每日更新。本站只提供剧目资料与官网导览，观看、播放请前往官网。
 
 - 本站：https://yhmanju.github.io/
 - 追剧指南：https://yhmanju.github.io/guide/
@@ -23,10 +23,6 @@
 
 ## 友情链接
 
-- [黄果短剧](https://huangguomax.com/)
-- [黄果短剧](https://huangguoduanju.net/)
-- [红豆短剧](https://hongdoudrama.com/)
-- [红豆应用](https://hongdouapp.com/)
 - [樱花漫剧](https://yhmanju.com/)
 - [51动漫](https://51dmdm.me/)
 - [樱花找剧](https://yhzhaoju.pages.dev/)

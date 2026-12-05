@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:53:20+08:00",
+  "generated_at": "2026-12-05T12:23:51+08:00",
   "timezone": "Asia/Shanghai",
   "drama_count": 830,
   "cover_count": 830,
@@ -216,6 +216,7 @@
     "未执行浏览器像素级截图比对，不承诺已达到逐像素一致。",
     "数据仅是采集样本，不是官网完整剧库。",
     "全站页脚与首页均有「友情链接」：黄果短剧（https://huangguomax.com/?utm_source=yhmanju_github&utm_medium=referral&utm_campaign=recommend_site 与 https://huangguoduanju.net/）、红豆短剧、红豆应用、樱花漫剧、51动漫；普通?utm_source=yhmanju_github&utm_medium=referral&utm_campaign=recommend_site a href，不加 nofollow。",
-    "2026-11-20 起增加「友情推荐专题」（/friends/ 及下属独立导览页），重点介绍黄果短剧与红豆短剧、红豆应用官网上的公开栏目和作品；观看请前往对应官网。"
+    "2026-11-20 起增加「友情推荐专题」（/friends/ 及下属独立导览页），重点介绍黄果短剧与红豆短剧、红豆应用官网上的公开栏目和作品；观看请前往对应官网。",
+    "2026-12-05 起全站页脚以及 /guide/、/jishu/ 增加「其他镜像」区块，链到已部署镜像的 /jishu/、/guide/ 和 5 个重点介绍页，不链首页；当前镜像自己的那一行在写出时去掉。"
   ]
 }
