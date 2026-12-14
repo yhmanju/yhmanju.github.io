@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T08:53:41+08:00",
+  "generated_at": "2026-12-14T08:49:24+08:00",
   "timezone": "Asia/Shanghai",
-  "drama_count": 830,
-  "cover_count": 830,
-  "fresh_count": 289,
-  "archived_kept": 541,
+  "drama_count": 833,
+  "cover_count": 833,
+  "fresh_count": 291,
+  "archived_kept": 542,
   "routes": [
     "/",
     "/complete",
@@ -47,7 +47,7 @@
     },
     {
       "url": "https://yhmanju.com/search?utm_source=yhmanju_github&utm_medium=referral&utm_campaign=recommend_site",
-      "title": "长视频搜索 - 10条结果 - 樱花漫剧",
+      "title": "视频搜索 - 5006条结果 - 樱花漫剧",
       "linked_dramas": 0
     },
     {
